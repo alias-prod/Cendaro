@@ -56,6 +56,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+/ENVIRONMENT
 *.pem
 *.key
 *.p12
